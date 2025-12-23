@@ -1,0 +1,117 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  min-height: 100vh;
+  width: 100vw;
+  overflow-x: hidden;
+  background-color: rgb(83, 64, 83);
+}
+#root{
+  min-height: 100vh;
+  width: 100%;
+}
+section{
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px;
+  background-color: rgb(205, 156, 204);
+}
+.todo{
+  min-height: 80vh;
+  width: 100%;
+  /* background-color: green; */
+  display: flex;
+}
+.todo>.part1{
+  height: 80vh;
+  width: 35%;
+  background-color: rgb(205, 156, 204);
+  justify-content: center;
+  align-items: center;
+  display: flex;
+}
+.todo>.part2{
+  min-height: 100%;
+  width: 65%;
+  background-color: rgb(205, 156, 204);
+  box-shadow: 0 0 5px black;
+  border-radius: 10px;
+  padding: 20px;
+
+}
+.part1>form{
+  width: 75%;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  /* background-color: rgb(67, 71, 79); */
+  box-shadow: 0 0 40px black;
+  border-radius: 30px;
+  padding: 50px;
+  gap: 20px;
+}
+.part1>form>button{
+  width: 95%;
+  padding: 5px;
+  background-color: blue;
+  border-radius: 30px;
+  font-size: 25px;
+  color: white;
+
+}
+.part1>form>h1{
+  color: black;
+  padding: 20px;
+  font-size: 50px;
+
+}
+.part1>form>input{
+  width: 95%;
+  padding: 10px;
+  border-radius: 20px;
+
+}
+.part1>form>textarea{
+  width: 95%;
+  height: 200px;
+  min-height:100% ;
+  border-radius: 10px;
+  padding: 10px;
+
+}
+.todo-container{
+  width: 100%;
+  flex-direction: column;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  
+}
+.todo-container>.item{
+  width: 100%;
+  padding: 20px;
+  background-color: rgb(205, 156, 204);
+  border-radius: 10px;
+  box-shadow: 0 0 10px black;
+  gap: 50px;
+}
+.b1{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgb(150, 238, 150);
+  margin-right: 20px;
+
+}
+.b2{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: rgb(255, 131, 131);
+  
+}
